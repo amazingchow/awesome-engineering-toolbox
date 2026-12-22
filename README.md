@@ -94,7 +94,7 @@ Comprehensive tools for network development, monitoring, and troubleshooting.
 
 ### Network Monitoring & Diagnostics
 
-- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Discover free proxies and check their responses against HTTP endpoints you are authorized to test.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies, checks them on the site you need and lets you use them right away.
 - [gping](https://github.com/orf/gping) - Ping with a graph. Visualize ping statistics in real-time.
 - [tcpprobe](https://github.com/mehrdadrad/tcpprobe) - Modern TCP performance observability tool.
 - [nethogs](https://github.com/raboof/nethogs) - Network bandwidth monitoring grouped by process. Like top but for network usage.
